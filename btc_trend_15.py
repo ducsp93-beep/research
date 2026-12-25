@@ -16,7 +16,7 @@ RUN_ON_START = os.getenv("RUN_ON_START", "1") == "1"  # also check right after l
 HEARTBEAT_MINUTES = 5          # "still alive" line while waiting
 MAX_HOURS = float(os.getenv("MAX_HOURS", "0"))  # 0 = no limit (GitHub sets this)
 
-N = 8
+N = 13
 NTFY_URL = "https://ntfy.sh/bounce15"
 ANCHOR_CANDLE = 900  # 15 min
 TO_CHECK = [  # (candle size in seconds, nth candle; 1 = the one still forming)
