@@ -33,4 +33,4 @@ jobs:
           RUN_ON_START: "1"
           # The script treats 0 as "no limit", so "once" uses a tiny value instead
           MAX_HOURS: ${{ inputs.run_for == 'once' && '0.0001' || inputs.run_for }}
-        run: python -u btc_trend_15.py
+        run: python -u btc_trend_run_at_mid_15.py
